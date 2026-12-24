@@ -1,3 +1,5 @@
+> **My role in this team project:** DevOps and security. See [my contributions](CONTRIBUTIONS.md).
+
 
 <table>
 <tr>
